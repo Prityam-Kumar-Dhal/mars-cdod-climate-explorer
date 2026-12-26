@@ -19,7 +19,7 @@ Interactive Python Streamlit web application to inspect, compare, and run meteor
    pip install -r requirements.txt
    ```
 
-3. Download the Martian CDOD NetCDF files (dustscenario_MY*_v2-*.nc) from Download Link 
+3. Download the Martian CDOD NetCDF files (dustscenario_MY*_v2-*.nc) from Mars Climate Database, Dustscenario 
 
 4. Open Terminal/PowerShell inside the downloaded repository 
 5. Launch the app:
