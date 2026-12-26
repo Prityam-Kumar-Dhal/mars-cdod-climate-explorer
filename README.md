@@ -12,15 +12,17 @@ Interactive Python Streamlit web application to inspect, compare, and run meteor
 
 ## Quick Start
 
-1. Install dependencies (optional if using Anaconda environment that already includes them):
+1. Download this repository
+2. Install dependencies (optional if using Anaconda environment that already includes them):
 
    ```bash
    pip install -r requirements.txt
    ```
 
-2. Verify your NetCDF directory (default: `D:\krigedcdod_v2\`). You can also change this path directly in the Streamlit sidebar.
+3. Download the Martian CDOD NetCDF files (dustscenario_MY*_v2-*.nc) from Download Link 
 
-3. Launch the app:
+4. Open Terminal/PowerShell inside the downloaded repository 
+5. Launch the app:
 
    ```bash
    streamlit run app.py
