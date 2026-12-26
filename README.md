@@ -27,7 +27,7 @@ Interactive Python Streamlit web application to inspect, compare, and run meteor
    ```bash
    streamlit run app.py
    ```
-
+6. import the data by pasting the files path in the top left corner and press enter
 ## Data Notes
 
 - Supports `dustscenario_MY*_v2-0.nc` (MY24–MY32), `v2-1.nc` (MY33), and `v2-5.nc` (MY34–MY36), automatically picking the highest version tag per Martian Year and ignoring extra version-specific metadata variables (`minMJD`, `maxMJD`, `aveMJD`) during concatenation.
